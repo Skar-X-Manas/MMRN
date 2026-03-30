@@ -1,0 +1,447 @@
+<!Doctype html>
+<html>
+	<head>
+        <!--icon-->
+		<link rel="icon" type="image/x-ico" href="nmr.ico"/>
+		<title>Contact Info - NMMR</title>
+		<!--Bootstrap-->
+		<title>My Resume Builder Website</title>
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	    <script src="jquery-3.6.4.min.js"></script>
+	    <script src="bootstrap.min.js"></script>
+		
+		<!--logo-->
+		<link rel="icon" type="image/png" href="logo.png">
+		<link rel="stylesheet" type="text/css" href="home-ss.css">
+        <link rel="stylesheet" href="bnav.css">
+
+        <!--Internal css-->
+        <style>
+            /*navigation bar*/
+            .navv{                                                    /*narbar related*/
+                background-image:url("navbar.jpg");
+                height: 60px;
+                position: fixed;
+                left: 0%;
+                right: 0%;
+                top: 0%;
+                box-shadow: 2px 2px 2px grey;
+            }
+
+            .center{
+                margin-top: 15px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .dropdown{
+                float: left;
+            }
+
+            .dropdown:hover .hbButton{
+                display: block;
+                margin-top: 5px;
+                background-color: lightblue;
+                width: 250px;
+                height: 1000px;
+            }
+
+            .hbButton{
+                display: none;
+                position: absolute;
+                min-width: 160px;
+                padding-left: 2px;
+                z-index: 1;
+            }
+
+            .hbButton a{
+                display: block;
+                text-decoration: none;
+                padding: 12px;
+                color: white; 
+            }
+
+            .hbButton a:hover{
+                color: black;
+                font-weight: bold;        
+            }
+
+            .navv img:hover {
+                background-color: grey;
+                opacity: 0.3;
+            }
+
+            .navv img{
+            display:inline;
+            padding-left: 10px;
+            padding-right: 10px;
+            justify-content: flex-start;
+            }
+
+            .navv li{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                margin-right: 50px;
+                font-weight: bold;
+                text-shadow: 2px 2px 2px grey;
+            }
+
+            .navv a{
+                color: white;
+                text-decoration: none;
+            }
+
+            nav{
+                margin-left: 800px;
+                background-color: white;
+                height: 80px;
+                margin-top: 65px;
+                align-items: center;
+                display: flex;
+                position: fixed;
+                padding-left: 180px;
+            }
+
+            a{
+                text-decoration: none;
+                color: black;
+            }
+
+            .ll{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                margin-right: 50px;
+                font-weight: bold;
+                text-shadow: 2px 2px 2px grey;
+            }
+
+            l{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                padding: 20px;
+                font-size: 16px;
+            }
+
+            .progress-custom
+            {
+                height: 30px;
+                width: 200px;
+                background-color: lightgray;
+            }
+           
+            /*text content*/
+            .tabel
+            {
+                width: 1050px;
+            }
+            .heading-sub-head
+            {
+                padding-left:200px;
+                padding-top:35px;
+                justify-content: center;
+            }
+            .head
+            {
+                color: aquamarine;
+                font-size: 32px;
+                margin-left: 80px;
+            }
+            .sub-head
+            {
+                color: rgb(189, 189, 189);
+                font-size: 20px;
+                margin-left: 80px;
+                padding-bottom: 30px;
+            }
+            label
+            {
+                font-size:12px;
+                color: rgb(102, 102, 102);
+                margin-right: 279px;
+                font-weight: bolder;
+            }
+            input
+            {
+                padding: 5px;
+                width: 300px;   
+                margin-right: 40px;
+                margin-bottom: 15px;
+            }
+            .profession
+            {
+                width: 645px;
+            }
+            .city
+            {
+                width:250px;
+            }
+            .country
+            {
+                width: 200px;
+            }
+            .pin
+            {
+                width: 105px;
+            }
+            .city-label
+            {
+                margin-right: 266px;
+            }
+            .country-label
+            {
+                margin-right: 195px;
+            }
+            .pin-label
+            {
+                margin-right: 0px;
+            }
+            .phone-label
+            {
+                margin-right: 253px;
+            }
+            .email-label
+            {
+                margin-right: 0px;
+            }
+            /*Image Section*/
+            .upload_img_sec
+            {
+                margin-left: 110px;
+            }
+            .NoImage
+            {
+                justify-content: fixed;
+                margin-bottom: 30px;
+                border: 1px;
+                height: 200px;
+                width: 200px;
+                border-radius: 100%;
+                z-index: -1;
+            }
+            .img-button-hidden
+            {
+                display:none;
+            }
+            .img-button
+            {
+                width: 150px;
+                margin-left: 30px;
+                z-index: 2;
+                border: 1px solid rgb(0, 89, 255);
+                background-color:  rgb(0, 89, 255);
+                color: white;
+                text-align: center;
+                font-size: larger;
+                font-weight: normal;
+            }
+            .back-button
+            {
+                color: rgb(0, 174, 255);
+                background-color: white;
+                border-color: rgb(0, 174, 255);
+                width: 150px;
+                height: 40px;
+                font-size: 12px;
+                padding:10px;
+            }
+            .nxt-button
+            {
+                color: white;
+                background-color: orangered;
+                border-color: orangered;
+                width: 180px;
+                height: 40px;
+                font-size: 12px;
+                padding: 10px;
+                margin-left: 620px;
+            }
+            .footer
+            {
+                padding-top: 50px;
+                padding-left: 280px;
+            }
+            .side{
+                margin-left: 80px;
+            }
+        </style>
+	</head>
+	<body>
+
+        <div class="navv">
+            <div class="dropdown">
+                <img src="icons/icons8-menu-rounded-90.png" height="60px" width="65px">
+                <div class="hbButton">
+                    <a href="contactUs.html"><li>Contact Us</li></a>
+                    <a href="feedback.html"><li>Feedback</li></a>
+                    <a href="members.html"><li>Members</li></a>
+                </div>
+            </img>
+            </div>
+            <div class="center">
+                <ul>
+                    <a href="home.html"><li>NMMR Resume Builder</li></a>
+                </ul>
+            </div>
+        </div>
+
+        <nav>
+            <div class="container-fluid">
+              <ul class="nav navbar-nav">
+                <li class="active" style="font-weight:bold;"><a href="#">Contact info</a></li>
+                <li><a href="#">Education</a></li>
+                <li><a href="#">Work experience</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Summary</a></li>
+              </ul>
+            </div>
+          </nav>
+        <br><br><br><br><br>
+        <div class="heading-sub-head">
+            <div class="head">
+                What do you want your employer to call you?
+            </div>
+            <div class="sub-head">
+                We suggest to leave your contact details too!
+            </div>
+            <table class="tabel" border="0px">
+            <tr>
+            <td>
+            <form action="template.html" method="GET" id="details">
+                <div class="side">
+                    <label for="firstname">First Name</label>
+                    <label for="lastname">Last Name</label><br>
+                    <input type="text" name="firstname" id="firstname" placeholder="e.g. Manas">
+                    <input type="text" name="lastname" id="lastname" placeholder="e.g. Gogoi"><br>
+
+                    <label for="profession">Profession</label><br>
+                    <input type="text" name="profession" id="profession" class="profession" placeholder="e.g. Software Engineer"><br>
+                    
+                    <label for="city" class="city-label">City</label>
+                    <label for="country" class="country-label">Country</label>
+                    <label for="pin" class="pin-label">Pin Code</label><br>
+                    <input type="text" name="city" id="city" class="city" placeholder="e.g. Guwahati">
+                    <input type="text" name="country" id="country" class="country" placeholder="e.g. India">
+                    <input type="text" name="pin" id="pin" class="pin" placeholder="e.g. 781017"><br>
+                    
+                    <label for="phone" class="phone-label">Phone Number</label>
+                    <label for="email" class="email-label">Email</label><br>
+                    <input type="number" name="phone" id="phone" placeholder="e.g. +91-9876543210">
+                    <input type="email" name="email" id="email" placeholder="e.g. manas.gogoi@gmail.com">
+                </div>
+                <!--input type="submit" value="Submit"-->
+            </form>
+            </td>
+            <td>
+                <div class="side">
+                    <form class="upload_img_sec" action="template.html" method="GET" id="dp">
+                        <img id="imagePreview" src="NoImage.jpg" alt="Profile Picture" class="NoImage">
+                        <input type="file" class="img-button-hidden" id="profilepic" name="profilepic" value="Upload Picture"></input>
+                        <label for="profilepic" class="img-button" name="Upload">Upload</button>
+                        <!--button type="submit">Submit</button-->
+                    </form>
+                </div>
+                
+
+                <!--Script for Profile Picture Preview-->
+                <script>
+                    function handleFileSelect(event) 
+                    {
+                        var input = event.target;
+                        var reader = new FileReader();
+                        reader.onload = function(){
+                        var dataURL = reader.result;
+                        var imagePreview = document.getElementById('imagePreview');
+                        imagePreview.src = dataURL;
+                        };
+                        reader.readAsDataURL(input.files[0]);
+                    }
+                    document.getElementById('profilepic').addEventListener('change', handleFileSelect, false);
+                </script>
+            </td>
+            </tr>
+            </table>
+        </div>
+        <div class="footer">
+            <a href="home.html"><input type="button" value="BACK" class="back-button"></input></a>
+            <a href="edu.html"><input type="button" value="NEXT" class="nxt-button" id="submitBtn" ></input></a>
+            <script>
+                const submitBtn = document.getElementById('submitBtn');
+                submitBtn.addEventListener('click', function()
+                {
+                    const imgInput = document.getElementById('profilepic');
+                    const file = imgInput.files[0];
+                    const fileName = encodeURIComponent(file.name);
+                    const form1Data = new FormData(document.getElementById('details'));
+                    const form2Data = new FormData(document.getElementById('dp'));
+                    const fileInput = document.getElementById('profilepic');
+                
+                const queryString = new URLSearchParams(form1Data).toString() +  '&profilepic=' + fileName;
+                window.location.href = 'template.html?' + queryString;
+                });
+            </script>
+            <!--script>
+                function submitForms() 
+                {
+                  const form1 = document.getElementById("details");
+                  const form2 = document.getElementById("dp");
+                  const xhr = new XMLHttpRequest();
+                  const formData1 = new FormData(form1);
+                  const formData2 = new FormData(form2);
+                  xhr.open("GET", "template.html?" + new URLSearchParams(formData1).toString());
+                  xhr.send(formData2);
+                  window.location.href = xhr.responseText;
+                }
+              </script-->
+        </div>
+        <div class="b_nav">
+            <ul>
+                <li>
+                    Connect with us on social media
+                    <li>
+                        <div class="images">
+                            <a href="https://www.linkedin.com/login" target="_blank"><img src="icons/linkedin.png" alt=""></a>
+                            <a href="https://www.facebook.com/" target="_blank"><img src="icons/fb.png" alt=""></a>
+                            <a href="https://www.instagram.com/" target="_blank"><img src="icons/ig.jpeg" alt=""></a>
+                            <a href="https://twitter.com/login?lang=en" target="_blank"><img src="icons/twit.png" alt=""></a>
+                        </div>
+                    </li>
+                    <div class="career">
+                        <li style="font-weight: bold;">
+                            CAREER RESOURCES
+                        </li>
+                        <a href="help.html"><li>Resume Help</li></a>
+                        <a href="example.html"><li>Resume Examples</li></a>
+                    </div>
+                    <div class="company">
+                        <li style="font-weight: bold;">
+                            OUR COMPANY
+                        </li>
+                        <a href="about.html"><li>About Us</li></a>
+                        <a href=""><li>MMRN</li></a>
+                    </div>
+                    <div class="support">
+                        <li style="font-weight: bold;">
+                            SUPPORT
+                        </li>
+                        <a href="faq.html"><li>FAQ</li></a>
+                        <a href="privacy.html"><li>Privacy</li></a>
+                        <a href="terms.html">	<li>Terms of Service</li></a>
+                        <a href="contactUs.html"><li>Contact Us</li></a>
+                    </div>
+                    <div class="text">
+                        <li>
+                            Copyright 2023 - mmrn.com
+                        </li>
+                    </div>
+                </li>
+            </ul>
+        </div>
+	</body>
+</html>

@@ -1,0 +1,192 @@
+<!Doctype html>
+<html>
+	<head>
+        <!--icon-->
+		<link rel="icon" type="image/x-ico" href="nmr.ico"/>
+		<title>Contact Info - NMMR</title>
+		<!--Bootstrap-->
+		<title>My Resume Builder Website</title>
+		<link rel="stylesheet" href="D:/MCA/Web Development/Nmmr/bootstrap-5.3.0-alpha1-dist/css/bootstrap.min.css">
+	    <script src="D:/MCA/Web Development/Nmmr/bootstrap-5.3.0-alpha1-dist/js/jquery-3.6.4.min.js"></script>
+	    <script src="D:/MCA/Web Development/Nmmr/bootstrap-5.3.0-alpha1-dist/js/bootstrap.min.js"></script>
+		
+		<!--logo-->
+		<link rel="icon" type="image/png" href="logo.png">
+		<link rel="stylesheet" type="text/css" href="home-ss.css">
+        
+        <!--Internal css-->
+        <style>
+            /*navigation bar*/
+            body
+            {
+                padding: 0px;
+            }
+            .progress-custom
+            {
+                height: 30px;
+                width: 200px;
+                background-color: lightgray;
+            }
+            .navbar
+            {
+                padding-left: 20px;
+                background-color: whitesmoke;
+                box-shadow: 0px 0px 5px 1px grey;
+            }
+            .navbar-brand
+            {
+                padding-right: 1000px;
+            }
+            /*text content*/
+            .heading-sub-head
+            {
+                padding-left:200px;
+                padding-top:35px;
+                justify-content: center;
+            }
+            .head
+            {
+                color: aquamarine;
+                font-size: 32px;
+            }
+            .sub-head
+            {
+                color: rgb(189, 189, 189);
+                font-size: 20px;
+                padding-bottom: 30px;
+            }
+            label
+            {
+                font-size:12px;
+                color: rgb(102, 102, 102);
+                margin-right: 279px;
+                font-weight: bolder;
+            }
+            input
+            {
+                padding: 5px;
+                width: 300px;
+                margin-right: 40px;
+                margin-bottom: 15px;
+            }
+            .profession
+            {
+                width: 645px;
+            }
+            .city
+            {
+                width:250px;
+            }
+            .country
+            {
+                width: 200px;
+            }
+            .pin
+            {
+                width: 105px;
+            }
+            .city-label
+            {
+                margin-right: 266px;
+            }
+            .country-label
+            {
+                margin-right: 196px;
+            }
+            .phone-label
+            {
+                margin-right: 255px;
+            }
+            .NoImage
+            {
+                justify-content: center;
+                margin-bottom: 30px;
+                border: 1px;
+                border-radius: 100%;
+            }
+            .img-button
+            {
+                width: 150px;
+            }
+            .back-button
+            {
+                color: rgb(0, 174, 255);
+                background-color: white;
+                border-color: rgb(0, 174, 255);
+                width: 150px;
+                height: 40px;
+                font-size: 12px;
+                padding:10px;
+            }
+            .nxt-button
+            {
+                color: white;
+                background-color: orangered;
+                border-color: orangered;
+                width: 180px;
+                height: 40px;
+                font-size: 12px;
+                padding: 10px;
+                margin-left: 640px;
+            }
+            .footer
+            {
+                padding-top: 50px;
+                padding-left: 200px;
+            }
+        </style>
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="home.html">NMMR</a>
+				<div class="progress progress-custom">
+					<div class="progress-bar " role="progressbar" style="width: 25%;" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">25%</div>
+				</div>
+        </nav>
+        <div class="heading-sub-head">
+            <div class="head">
+                What do you want your employer to call you?
+            </div>
+            <div class="sub-head">
+                We suggest to leave your contact details too!
+            </div>
+            <table>
+            <tr>
+            <td>
+            <form>
+                <div>
+                    <label for="firstname">First Name</label>
+                    <label for="lastname">Last Name</label><br>
+                    <input type="text" id="firstname" placeholder="e.g. Manas">
+                    <input type="text" id="lastname" placeholder="e.g. Gogoi"><br>
+
+                    <label for="profession">Profession</label><br>
+                    <input type="text" id="profession" class="profession" placeholder="e.g. Software Engineer"><br>
+                    
+                    <label for="city" class="city-label">City</label>
+                    <label for="country" class="country-label">Country</label>
+                    <label for="pin" class="pin-label">Pin Code</label><br>
+                    <input type="text" id="city" class="city" placeholder="e.g. Guwahati">
+                    <input type="text" id="country" class="country" placeholder="e.g. India">
+                    <input type="text" id="pin" class="pin" placeholder="e.g. 781017"><br>
+                    
+                    <label for="phone" class="phone-label">Phone Number</label>
+                    <label for="email">Email</label><br>
+                    <input type="number" id="phone" placeholder="e.g. +91-9876543210">
+                    <input type="email" id="email" placeholder="e.g. manas.gogoi@gmail.com">
+                </div>
+            </form>
+            </td>
+            <td>
+                <img src="NoImage.jpg" width="150px" class="NoImage"/>
+                <input type="button" value="Upload Photo" class="img-button"></input>
+            </td>
+            </tr>
+            </table>
+        </div>
+        <div class="footer">
+            <input type="button" value="BACK" class="back-button"></input>
+            <input type="button" value="NEXT: WORK HISTORY" class="nxt-button"></input>
+        </div>
+	</body>
+</html>

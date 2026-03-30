@@ -1,0 +1,334 @@
+    <!Doctype html>
+<html>
+	<head>
+        <!--icon-->
+		<link rel="icon" type="image/x-ico" href="nmr.ico"/>
+		<title>Work History - NMMR</title>
+		<!--Bootstrap-->
+		<title>My Resume Builder Website</title>
+		<link rel="stylesheet" href="D:/MCA/Web Development/Nmmr/bootstrap-5.3.0-alpha1-dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+		
+		<!--logo-->
+		<link rel="icon" type="image/png" href="logo.png">
+		<link rel="stylesheet" type="text/css" href="home-ss.css">
+        <link rel="stylesheet" href="bnav.css">
+
+        <!--Internal css-->
+        <style>
+            /*navigation bar*/
+            .navv{                                                    /*narbar related*/
+                background-image:url("navbar.jpg");
+                height: 60px;
+                position: fixed;
+                left: 0%;
+                right: 0%;
+                top: 0%;
+                box-shadow: 2px 2px 2px grey;
+            }
+
+            .center{
+                margin-top: 15px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .dropdown{
+                float: left;
+            }
+
+            .dropdown:hover .hbButton{
+                display: block;
+                margin-top: 5px;
+                background-color: lightblue;
+                width: 250px;
+                height: 1000px;
+            }
+
+            .hbButton{
+                display: none;
+                position: absolute;
+                min-width: 160px;
+                padding-left: 2px;
+                z-index: 1;
+            }
+
+            .hbButton a{
+                display: block;
+                text-decoration: none;
+                padding: 12px;
+                color: white; 
+            }
+
+            .hbButton a:hover{
+                color: black;
+                font-weight: bold;        
+            }
+
+            .navv img:hover {
+                background-color: grey;
+                opacity: 0.3;
+            }
+
+            .navv img{
+                display:inline;
+                padding-left: 10px;
+                padding-right: 10px;
+                justify-content: flex-start;
+            }
+
+            .navv li{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                margin-right: 50px;
+                font-weight: bold;
+                text-shadow: 2px 2px 2px grey;
+            }
+
+            .navv a{
+                color: white;
+                text-decoration: none;
+            }
+
+            nav a{
+                color: black;
+                text-decoration: none;
+            }
+            .side{
+                margin-left: 80px;
+            }
+
+            nav{
+                margin-left: 800px;
+                background-color: white;
+                height: 80px;
+                margin-top: 65px;
+                align-items: center;
+                display: flex;
+                position: fixed;
+                padding-left: 180px;
+            }
+            .progress-custom
+            {
+                height: 30px;
+                width: 200px;
+                background-color: lightgray;
+            }
+            /*text content*/
+            .heading-sub-head
+            {
+                padding-left:200px;
+                padding-top:35px;
+                justify-content: center;
+            }
+            .head
+            {
+                color: aquamarine;
+                font-size: 32px;
+            }
+            .sub-head
+            {
+                color: rgb(189, 189, 189);
+                font-size: 20px;
+                padding-bottom: 30px;
+            }
+            label
+            {
+                font-size:12px;
+                color: rgb(102, 102, 102);
+                margin-right: 279px;
+                font-weight: bolder;
+            }
+            input
+            {
+                padding: 5px;
+                width: 300px;
+                margin-right: 40px;
+                margin-bottom: 15px;
+            }
+            .profession
+            {
+                width: 645px;
+            }
+            .city
+            {
+                width:250px;
+            }
+            .country
+            {
+                width: 200px;
+            }
+            .pin
+            {
+                width: 105px;
+            }
+            .city-label
+            {
+                margin-right: 266px;
+            }
+            .country-label
+            {
+                margin-right: 196px;
+            }
+            .date
+            {
+                margin-right: 255px;
+            }
+            .NoImage
+            {
+                justify-content: center;
+                margin-bottom: 30px;
+                border: 1px;
+                border-radius: 100%;
+            }
+            .img-button
+            {
+                width: 150px;
+            }
+            .back-button
+            {
+                color: rgb(0, 174, 255);
+                background-color: white;
+                border-color: rgb(0, 174, 255);
+                width: 150px;
+                height: 40px;
+                font-size: 12px;
+                padding:10px;
+            }
+            .nxt-button
+            {
+                color: white;
+                background-color: orangered;
+                border-color: orangered;
+                width: 180px;
+                height: 40px;
+                font-size: 12px;
+                padding: 10px;
+                margin-left: 640px;
+            }
+            .footer
+            {
+                padding-top: 50px;
+                padding-left: 200px;
+            }
+           
+        </style>
+	</head>
+	<body>
+        <div class="navv">
+            <div class="dropdown">
+                <img src="icons/icons8-menu-rounded-90.png" height="60px" width="65px">
+                <div class="hbButton">
+                    <a href="contactUs.html"><li>Contact Us</li></a>
+                    <a href="feedback.html"><li>Feedback</li></a>
+                    <a href="members.html"><li>Members</li></a>
+                </div>
+            </img>
+            </div>
+            <div class="center">
+                <ul>
+                    <a href="home.html"><li>NMMR Resume Builder</li></a>
+                </ul>
+            </div>
+        </div>
+		<nav>
+            <div class="container-fluid">
+              <ul class="nav navbar-nav">
+                <li><a href="#">Contact info</a></li>
+                <li><a href="#">Education</a></li>
+                <li class="active" style="font-weight:bold;"><a href="#">Work experience</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Summary</a></li>
+              </ul>
+            </div>
+          </nav>
+        <br><br><br><br><br>
+        <div class="side">
+            <div class="heading-sub-head">
+                <div class="head">
+                    Tell us about your most recent job
+                </div><br>
+                
+                <table>
+                <tr>
+                <td>
+                <form>
+                    <div>
+                        <label for="jobtitle">Job Title</label>
+                        <label for="employer">Employer</label><br>
+                        <input type="text" id="jobtitle" placeholder="e.g. Sales Manager">
+                        <input type="text" id="employer" placeholder="e.g. Company Name"><br>
+    
+                    
+                        
+                        <label for="city" class="city-label">City</label>
+                        <label for="country" class="country-label">Country</label>
+                        <label for="pin" class="pin-label">Pin Code</label><br>
+                        <input type="text" id="city" class="city" placeholder="e.g. Guwahati">
+                        <input type="text" id="country" class="country" placeholder="e.g. India">
+                        <input type="text" id="pin" class="pin" placeholder="e.g. 781017"><br>
+                        
+                        <label for="startdate" class="date">Start Date</label>
+                        <label for="enddate" class="date">End Date</label><br>
+                        <input type="date" id="startdate" placeholder="Start Date">
+                        <input type="date" id="enddate" placeholder="End Date">
+                    </div>
+                </form>
+                </td>
+                </table>
+            </div>
+        
+        <div class="footer">
+            <a href="edu.html"><input type="button" value="BACK" class="back-button"></input></a>
+            <a href="skills.html"><input type="button" value="NEXT" class="nxt-button"></input></a>
+        </div>
+    </div>
+
+    <div class="b_nav">
+        <ul>
+            <li>
+                Connect with us on social media
+                <li>
+                    <div class="images">
+                        <a href="https://www.linkedin.com/login" target="_blank"><img src="icons/linkedin.png" alt=""></a>
+                        <a href="https://www.facebook.com/" target="_blank"><img src="icons/fb.png" alt=""></a>
+                        <a href="https://www.instagram.com/" target="_blank"><img src="icons/ig.jpeg" alt=""></a>
+                        <a href="https://twitter.com/login?lang=en" target="_blank"><img src="icons/twit.png" alt=""></a>
+                    </div>
+                </li>
+                <div class="career">
+                    <li style="font-weight: bold;">
+                        CAREER RESOURCES
+                    </li>
+                    <a href="help.html"><li>Resume Help</li></a>
+                    <a href="example.html"><li>Resume Examples</li></a>
+                </div>
+                <div class="company">
+                    <li style="font-weight: bold;">
+                        OUR COMPANY
+                    </li>
+                    <a href="about.html"><li>About Us</li></a>
+                    <a href=""><li>MMRN</li></a>
+                </div>
+                <div class="support">
+                    <li style="font-weight: bold;">
+                        SUPPORT
+                    </li>
+                    <a href="faq.html"><li>FAQ</li></a>
+                    <a href="privacy.html"><li>Privacy</li></a>
+                    <a href="terms.html">	<li>Terms of Service</li></a>
+                    <a href="contactUs.html"><li>Contact Us</li></a>
+                </div>
+                <div class="text">
+                    <li>
+                        Copyright 2023 - mmrn.com
+                    </li>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+	</body>
+</html>

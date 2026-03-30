@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" type="text/css" href="nav.css">  
+  <title>Resume Preview- NMMR</title>
+  <!--icon-->
+  <link rel="icon" type="image/x-ico" href="nmr.ico"/>
+  <title>Contact Info - NMMR</title>
+  <!--Bootstrap-->
+  <title>My Resume Builder Website</title>
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <script src="bootstrap.min.js"></script>
+  
+  <!--Jquery-->
+  <script src="jquery-3.6.4.min.js"></script>
+
+  <!--Javascript-->
+  <script src="download.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.3.4/jspdf.min.js"></script>
+  <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"
+            integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        >
+  </script>
+
+  <style>
+    /*Name Picture Designation*/
+    .ProfilePic
+    {
+        border: 5px solid white;
+        border-radius: 50%;
+        object-fit: cover;
+        width: 150px;
+        height: 150px;
+        margin-right: 100px;
+        margin-top: 26px;
+    }
+    figure
+    {
+        position: center;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        z-index: 2;
+        margin-left: 190px;
+    }
+    figcaption
+    {
+        align-items: right;
+    }
+    .fName
+    {
+        margin-top: 26px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .lName
+    {
+        margin-top: 2px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .designation
+    {
+        font-size: 11.5px;
+        font-weight: lighter;
+    }
+    
+    /*Background*/
+    .horizontal-strip
+    {
+        position: fixed;
+        top: 70px;
+        background-color: pink;
+        width: 595.5px;
+        height: 200px;
+        margin-left: 0px;
+        z-index: 1;
+    }
+    .vertical-strip
+    {
+        position: fixed;
+        left: 50px;
+        background-color: rgb(92, 156, 135);
+        width: 200px;
+        height: 99.5%;
+        z-index: -2;
+    }
+    .in-vertical-strip
+    {
+        position: fixed;
+        left: 50px;
+        background-color: rgb(92, 156, 135);
+        width: 200px;
+        height: 570.5px;
+    }
+    /*Contents*/
+    .details-in-strip
+    {
+        position: fixed;
+        margin-top: 220px;
+        margin-left: 35px;
+        color: white;
+        padding: 20px;
+        z-index: 3;
+    }
+    .title
+    {
+        margin-top: 25px;
+        font-weight: bold;
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+    .details
+    {
+        font-size: 10px;
+        line-height: 15px;
+    }
+    .cas
+    {
+        margin-bottom: 3px;
+        font-weight: 500;
+        font-style: italic;
+    }
+    .title2
+    {
+        margin-top: 50px;
+        font-weight: bold;
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+    .details2
+    {
+        font-size: 10px;
+        line-height: 15px;
+    }
+    /*details*/
+    .details-out-strip
+    {
+        position: fixed;
+        margin-top: 220px;
+        margin-left: 270px;
+        color: black;
+        padding: 20px;
+    }
+    .title3
+    {
+        margin-top: 25px;
+        font-weight: bold;
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+    .details3
+    {
+        font-size: 10px;
+        line-height: 15px;
+    }
+    .institute
+    {
+        margin-bottom: 3px;
+        font-weight: bold;
+    }
+    .title4
+    {
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+    .preview
+    {
+        border: 2px solid black;
+        width: 600px;
+        height: 100%;
+        margin: 10px;
+        position: fixed;
+    }
+    .Download-b
+    {
+        position: fixed;
+        margin-left: 850px;
+        margin-top: 450px;
+        width: 300px;
+        height: 50px;
+        border: solid orangered;
+        color: orangered;
+        background-color: white;
+        font-weight: bolder;
+    }
+    .Print-b
+    {
+        position: fixed;
+        margin-left: 850px;
+        margin-top: 510px;
+        width: 300px;
+        height: 50px;
+        border: solid rgb(0, 89, 255);
+        color: white;
+        background-color: rgb(0, 89, 255);
+        font-weight: bolder;
+    }
+    .success-head
+    {
+        position: fixed;
+        margin-left: 770px;
+        margin-top: 150px;
+        color: rgb(0, 89, 255);
+        font-weight: bolder;
+        font-size: 50px;
+    }
+    .success-tail
+    {
+        position: fixed;
+        margin-left: 810px;
+        margin-top: 250px;
+        width: 420px;
+        color: lightslategray;
+        word-spacing: 10px;
+        font-size: 20px;
+        font-weight: lighter;
+        line-height: 30px;
+    }
+    .thanks
+    {
+        position: fixed;
+        margin-left: 945px;
+        margin-top: 365px;
+        width: 300px;
+        color: lightslategray;
+        word-spacing: 10px;
+        font-size: 15px;
+        font-weight: lighter;
+        line-height: 30px;
+    }
+    .frame
+    {
+        width: 100%;
+        height: 200px;
+        position: fixed;
+        margin-left:700px ;
+    }
+  </style>
+</head>
+    <body>
+        <div class="preview" id="resume">
+        <div class="vertical-strip">
+        </div>
+            <div class="details-in-strip">
+                <div class="title">
+                    PROFILE
+                </div>
+                <div class="details">
+                    <div class="cas">Artist at YG Entertainment</div>
+                    I am a responsible and orderly person.<br/>
+                    I am looking forward for my<br/> first Work Experience
+                </div>
+                <div class="title2">
+                    CONTACT ME
+                </div>
+                <div class="details2">
+                    <div><span id="phone"></span></div>
+                    <div><span id="email"></span></div>
+                    <div><span id="city"></span>,<span id="pin"></span>,<span id="country"></span></div>
+                </div>
+            </div>
+        <div class="horizontal-strip">
+            <div class="in-vertical-strip">
+                <figure>
+                    <img id="profilepic" src="NoImage.jpg" alt="Profile Picture" class="ProfilePic"/>
+                    <figcaption>
+                        <div class="fName"><span id="firstname"></span></div>
+                        <div class="lName"><span id="lastname"></span></div>
+                        <div class="designation"><span id="profession"></span></div>
+                    </figcaption>
+                </figure>
+            </div>  
+        </div>
+        <div class="details-out-strip">
+            <div class="title3">
+                EDUCATION
+            </div>
+            <div class="details3">
+                <div class="institute">Something University</div>
+                <div>Masters In Computer Applications,In Progress</div>
+                <div class="institute">Anything College</div>
+                <div>2019-2022</div>
+            </div>
+            <div class="title4">
+                LANGUAGES
+            </div>
+            <div class="details3">
+                <div>Native English</div>
+                <div>Thai</div>
+                <div>Korean</div>
+                <div>Japenese</div>
+            </div>
+            <div class="title4">
+                SKILLS
+            </div>
+            <div class="details3">
+                <div>Modelling</div>
+                <div>Dancing</div>
+                <div>Rapping</div>
+            </div>
+            <div class="title4">
+                WORK EXPERIENCE
+            </div>
+            <div class="details3">
+                <div class="institute">YG Entertainment</div>
+                <div>2016-Present</div>
+            </div>
+        </div>
+        </div>
+        <div class="success-head">Congratulations!</div>
+        <div class="success-tail">You have succesfully created Your Resume. We wish You all the Luck for your First Job.</div>
+        <div class="thanks">~Thank You For Using Our Service!</div>
+        <div>
+            <button class="Download-b" id="download-btn">Download</button>
+            <button class="Print-b" id="print-btn">Print</button>
+        </div>
+        <!--receiving data-->
+        <script>
+            const urlParams = new URLSearchParams(window.location.search);
+            const fname = urlParams.get('firstname');
+            const lname = urlParams.get('lastname');
+            const profession = urlParams.get('profession');
+            const city = urlParams.get('city');
+            const country = urlParams.get('country');
+            const pin = urlParams.get('pin');
+            const phone = urlParams.get('phone');
+            const email = urlParams.get('email');
+            const image = urlParams.get('profilepic');
+            if (image)
+            {
+                      document.getElementById('profilepic').setAttribute('src', image);
+            }
+            document.getElementById('firstname').textContent = fname;
+            document.getElementById('lastname').textContent = lname;
+            document.getElementById('profession').textContent = profession;
+            document.getElementById('city').textContent = city;
+            document.getElementById('country').textContent = country;
+            document.getElementById('pin').textContent = pin;
+            document.getElementById('phone').textContent = phone;
+            document.getElementById('email').textContent = email;
+        </script>
+    </body>
+</html>

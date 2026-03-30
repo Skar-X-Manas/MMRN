@@ -1,0 +1,305 @@
+<!Doctype html>
+<html>
+	<head>
+        <!--icon-->
+		<link rel="icon" type="image/x-ico" href="nmr.ico"/>
+		<title>Contact Info - NMMR</title>
+		<!--Bootstrap-->
+		<title>My Resume Builder Website</title>
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	    <script src="jquery-3.6.4.min.js"></script>
+	    <script src="bootstrap.min.js"></script>
+		
+		<!--logo-->
+		<link rel="icon" type="image/png" href="logo.png">
+		<link rel="stylesheet" type="text/css" href="home-ss.css">
+        <link rel="stylesheet" href="bnav.css">
+
+        <!--Internal css-->
+        <style>
+             .navv{                                                    /*narbar related*/
+                background-image:url("navbar.jpg");
+                height: 60px;
+                position: fixed;
+                left: 0%;
+                right: 0%;
+                top: 0%;
+                box-shadow: 2px 2px 2px grey;
+            }
+
+            .center{
+                margin-top: 15px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .dropdown{
+                float: left;
+            }
+
+            .dropdown:hover .hbButton{
+                display: block;
+                margin-top: 5px;
+                background-color: lightblue;
+                width: 250px;
+                height: 1000px;
+            }
+
+            .hbButton{
+                display: none;
+                position: absolute;
+                min-width: 160px;
+                padding-left: 2px;
+                z-index: 1;
+            }
+
+            .hbButton a{
+                display: block;
+                text-decoration: none;
+                padding: 12px;
+                color: white; 
+            }
+
+            .hbButton a:hover{
+                color: black;
+                font-weight: bold;        
+            }
+
+            .navv img:hover {
+                background-color: grey;
+                opacity: 0.3;
+            }
+
+            .navv img{
+                display:inline;
+                padding-left: 10px;
+                padding-right: 10px;
+                justify-content: flex-start;
+            }
+
+            .navv li{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                margin-right: 50px;
+                font-weight: bold;
+                text-shadow: 2px 2px 2px grey;
+            }
+
+            .navv a{
+                color: white;
+                text-decoration: none;
+            }
+
+            nav a{
+                color: black;
+                text-decoration: none;
+            }
+            .side{
+                margin-left: 80px;
+            }
+
+            nav{
+                margin-left: 800px;
+                background-color: white;
+                height: 80px;
+                margin-top: 65px;
+                align-items: center;
+                display: flex;
+                position: fixed;
+                padding-left: 180px;
+            }
+
+            .heading-sub-head
+            {
+                padding-left:200px;
+                padding-top:35px;
+                justify-content: center;
+            }
+            .head
+            {
+                margin-top: 20px;
+                margin-bottom: 10px;
+                color: aquamarine;
+                font-size: 32px;
+                padding-left: 380px;
+                text-align: left;
+            }
+           
+            .sub-head
+            {
+                color: rgb(189, 189, 189);
+                font-size: 20px;
+                padding-bottom: 30px;
+                padding-left: 380px;
+                text-align: left;
+            }
+            label
+            {
+                font-size:12px;
+                color: rgb(102, 102, 102);
+                margin-right: 279px;
+                font-weight: bolder;
+            }
+            input
+            {
+                padding: 5px;
+                width: 300px;
+                margin-right: 40px;
+                margin-bottom: 15px;
+            }
+            .footer
+            {
+                padding-top: 50px;
+                padding-left: 280px;
+            }
+            .btn-check
+            {   
+                color: white;
+                background-color: rgb(73, 156, 245);
+                border-color: rgb(73, 156, 245);
+                width: 20px;
+                height: 30px;
+                padding: 10px;
+                margin-right: 10px;
+                margin-left: 500px;
+            }
+            .btn-primary
+            {   
+                color: white;
+                border-radius: 5px;
+                position: relative;
+                bottom: 10px;
+                font-size: 15px;
+                background-color: rgb(73, 156, 245);
+                border: 5px solid rgb(73, 156, 245);
+            }
+            div.justified{
+                display: flex;
+                justify-content: center;
+            }
+            .text
+            {
+                padding-left: 380px;
+                color:rgb(189, 189, 189);
+                font-size: 20px;
+            }
+            .nxt-button
+            {
+                color: white;
+                background-color: orangered;
+                border-color: orangered;
+                width: 180px;
+                height: 40px;
+                font-size: 12px;
+                padding: 10px;
+                margin-left: 640px;
+            }
+            .back-button
+            {
+                color: rgb(0, 174, 255);
+                background-color: white;
+                border-color: rgb(0, 174, 255);
+                width: 150px;
+                height: 40px;
+                font-size: 12px;
+                padding:10px;
+            }
+        </style>
+	</head>
+	<body>
+        <div class="navv">
+            <div class="dropdown">
+                <img src="icons/icons8-menu-rounded-90.png" height="60px" width="65px">
+                <div class="hbButton">
+                    <a href="contactUs.html"><li>Contact Us</li></a>
+                    <a href="feedback.html"><li>Feedback</li></a>
+                    <a href="members.html"><li>Members</li></a>
+                </div>
+            </img>
+            </div>
+            <div class="center">
+                <ul>
+                    <a href="home.html"><li>NMMR Resume Builder</li></a>
+                </ul>
+            </div>
+        </div>
+
+        <nav >
+            <div class="container-fluid">
+              <ul class="nav navbar-nav">
+                <li><a href="#">Contact info</a></li>
+                <li><a href="#">Education</a></li>
+                <li><a href="#">Work experience</a></li>
+                <li><a href="#">Skills</a></li>
+                <li class="active" style="font-weight:bold;"><a href="#">Summary</a></li>
+              </ul>
+            </div>
+          </nav>
+        <br><br><br><br><br><br>
+
+        <div class="head">
+            Summary
+        </div>
+        <div class="sub-head">
+            Tell us about yourself
+        </div>
+        <div class="justified">
+            <textarea cols="100" rows="10"></textarea>
+        </div><br><br>
+        <div class="text">
+            You're almost done with creating your resume!<br><br>
+            Click Generate to finalise your resume
+        </div><br>
+        <div class="footer">
+            <a href="skills.html"><button class="back-button">Back</button></a>
+            <a href="template.html"><button class="nxt-button">Generate</button></a>
+        </div>
+        <div class="b_nav">
+            <ul>
+                <li>
+                    Connect with us on social media
+                    <li>
+                        <div class="images">
+                            <a href="https://www.linkedin.com/login" target="_blank"><img src="icons/linkedin.png" alt=""></a>
+                            <a href="https://www.facebook.com/" target="_blank"><img src="icons/fb.png" alt=""></a>
+                            <a href="https://www.instagram.com/" target="_blank"><img src="icons/ig.jpeg" alt=""></a>
+                            <a href="https://twitter.com/login?lang=en" target="_blank"><img src="icons/twit.png" alt=""></a>
+                        </div>
+                    </li>
+                    <div class="career">
+                        <li style="font-weight: bold;">
+                            CAREER RESOURCES
+                        </li>
+                        <a href="help.html"><li>Resume Help</li></a>
+                        <a href="example.html"><li>Resume Examples</li></a>
+                    </div>
+                    <div class="company">
+                        <li style="font-weight: bold;">
+                            OUR COMPANY
+                        </li>
+                        <a href="about.html"><li>About Us</li></a>
+                        <a href=""><li>MMRN</li></a>
+                    </div>
+                    <div class="support">
+                        <li style="font-weight: bold;">
+                            SUPPORT
+                        </li>
+                        <a href="faq.html"><li>FAQ</li></a>
+                        <a href="privacy.html"><li>Privacy</li></a>
+                        <a href="terms.html">	<li>Terms of Service</li></a>
+                        <a href="contactUs.html"><li>Contact Us</li></a>
+                    </div>
+                    <div class="text">
+                        <li>
+                            Copyright 2023 - mmrn.com
+                        </li>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </body>
+</html>

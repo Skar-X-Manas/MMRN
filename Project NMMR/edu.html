@@ -1,0 +1,373 @@
+<!Doctype html>
+<html>
+	<head>
+        <!--icon-->
+		<link rel="icon" type="image/x-ico" href="nmr.ico"/>
+		<title>Contact Info - NMMR</title>
+		<!--Bootstrap-->
+		<title>My Resume Builder Website</title>
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	    <script src="jquery-3.6.4.min.js"></script>
+	    <script src="bootstrap.min.js"></script>
+		
+		<!--logo-->
+		<link rel="icon" type="image/png" href="logo.png">
+		<link rel="stylesheet" type="text/css" href="home-ss.css">
+        <link rel="stylesheet" href="bnav.css">
+
+        <!--Internal css-->
+        <style>
+            /*navigation bar*/
+            .navv{                                                    /*narbar related*/
+                background-image:url("navbar.jpg");
+                height: 60px;
+                position: fixed;
+                left: 0%;
+                right: 0%;
+                top: 0%;
+                box-shadow: 2px 2px 2px grey;
+            }
+
+            .center{
+                margin-top: 15px;
+                display: flex;
+                justify-content: center;
+            }
+
+            .dropdown{
+                float: left;
+            }
+
+            .dropdown:hover .hbButton{
+                display: block;
+                margin-top: 5px;
+                background-color: lightblue;
+                width: 250px;
+                height: 1000px;
+            }
+
+            .hbButton{
+                display: none;
+                position: absolute;
+                min-width: 160px;
+                padding-left: 2px;
+                z-index: 1;
+            }
+
+            .hbButton a{
+                display: block;
+                text-decoration: none;
+                padding: 12px;
+                color: white; 
+            }
+
+            .hbButton a:hover{
+                color: black;
+                font-weight: bold;        
+            }
+
+            .navv img:hover {
+                background-color: grey;
+                opacity: 0.3;
+            }
+
+            .navv img{
+                display:inline;
+                padding-left: 10px;
+                padding-right: 10px;
+                justify-content: flex-start;
+            }
+
+            .navv li{
+                text-decoration: none;
+                display: inline;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                margin-right: 50px;
+                font-weight: bold;
+                text-shadow: 2px 2px 2px grey;
+            }
+
+            .navv a{
+                color: white;
+                text-decoration: none;
+            }
+
+            nav{
+                margin-left: 800px;
+                background-color: white;
+                height: 80px;
+                margin-top: 65px;
+                align-items: center;
+                display: flex;
+                position: fixed;
+                padding-left: 180px;
+            }
+
+            .progress-custom
+            {
+                height: 30px;
+                width: 200px;
+                background-color: lightgray;
+            }
+            /*text content*/
+            .heading-sub-head
+            {
+                padding-left:200px;
+                padding-top:35px;
+                justify-content: center;
+            }
+            .head
+            {
+                color: aquamarine;
+                font-size: 32px;
+            }
+            .sub-head
+            {
+                color: rgb(189, 189, 189);
+                font-size: 20px;
+                padding-bottom: 30px;
+            }
+            label
+            {
+                font-size:12px;
+                color: rgb(102, 102, 102);
+                margin-right: 279px;
+                font-weight: bolder;
+            }
+            input
+            {
+                padding: 5px;
+                width: 300px;
+                margin-right: 40px;
+                margin-bottom: 15px;
+            }
+            .school
+            {
+                width: 150px;
+		    margin-right:250px;
+            }
+		.school_box
+		{
+			margin-right:100px;
+		}
+		.hschool
+		{
+			 width: 150px;
+		   	 margin-right:250px;
+		}
+		.hschool_box
+		{
+			margin-right:100px;
+		}
+            .y_o_p
+            {
+                width:100px;
+            }
+		.university
+		{
+			width:100px;
+		}
+		.course
+		{
+		   	 margin-left:22px;
+		}
+            .uni_box
+            {
+			margin-right:100px;
+		} 
+            
+            .pic
+            {
+                justify-content: center;
+  		    height:300px;
+		    width:300px;
+                border: 1px solid white;
+                border-radius: 100%;
+		    margin-right:100px;
+            }
+            .img-button
+            {
+                width: 150px;
+            }
+            .back-button
+            {
+                color: rgb(0, 174, 255);
+                background-color: white;
+                border-color: rgb(0, 174, 255);
+                width: 150px;
+                height: 40px;
+                font-size: 12px;
+                padding:10px;
+            }
+            .nxt-button
+            {
+                color: white;
+                background-color: orangered;
+                border-color: orangered;
+                width: 180px;
+                height: 40px;
+                font-size: 12px;
+                padding: 10px;
+                margin-left: 730px;
+            }
+		.details
+		{
+			padding-left:200px;
+		}
+		.tbl
+		{
+			width:100%;
+		}
+
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        .side{
+                margin-left: 80px;
+            }
+
+        .footer
+        {
+            padding-top: 50px;
+            padding-left: 200px;
+        }
+
+    </style>
+	</head>
+	<body>
+
+        <div class="navv">
+            <div class="dropdown">
+                <img src="icons/icons8-menu-rounded-90.png" height="60px" width="65px">
+                <div class="hbButton">
+                    <a href="contactUs.html"><li>Contact Us</li></a>
+                    <a href="feedback.html"><li>Feedback</li></a>
+                    <a href="members.html"><li>Members</li></a>
+                </div>
+            </img>
+            </div>
+            <div class="center">
+                <ul>
+                    <a href="home.html"><li>NMMR Resume Builder</li></a>
+                </ul>
+            </div>
+        </div>
+
+        <nav>
+            <div class="container-fluid">
+              <ul class="nav navbar-nav">
+                <li><a href="#">Contact info</a></li>
+                <li class="active" style="font-weight:bold;"><a href="#">Education</a></li>
+                <li><a href="#">Work experience</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Summary</a></li>
+              </ul>
+            </div>
+          </nav>
+        <br><br><br><br>
+        <div class="side">
+            <div class="heading-sub-head">
+                <div class="head">
+                    Tell us about your education?
+                </div>
+                <div class="sub-head">
+                   Add the year of Graduation
+                </div>
+          </div>
+        </div>
+
+       <div class="side">
+        <table border=0px class="tbl">
+            <tr>
+            <td>
+                <form class="details">
+                    <div>
+                  <label for="sschool" class="school">School Name(10th):</label>
+                  <label for="y_o_p" class="y_o_p">Year of Passing</label><br/>
+                  <input type="text" id="sschool" class="school_box" placeholder="eg: Dehli Public school">
+                  <input type="text" id="y_o_p" placeholder="eg: 2016"><br>
+
+                  <label for="hschool" class="hschool" >School Name(12th):</label>
+                  <label for="y_o_j_p_s">Year of Joining and Passing</label><br/>
+                  <input type="text" id="school" placeholder="eg: Dehli Public school" class="hschool_box">
+                  <input type="text" id="y_o_j_p_s" placeholder="eg: 2016-2018"><br>
+
+                        <label for="Uni" class="university">Degree:</label>
+                  <label for="course" class="course">Course Name:</label><br>
+                        <input type="text" id="Uni" placeholder="University Name" class="uni_box"/>
+                 <input type="text" id="Uni" placeholder="Course Name"/><br>
+                        <label for="y_o_j_p_u">Year of joining and passing</label><br>
+                        <input type="text" id="y_o_j_p_u" placeholder="e.g. 2019-2021"/><br>
+                  
+                <label for="Uni" class="university">Degree:</label>
+                  <label for="course" class="course">Course Name:</label><br>
+                        <input type="text" id="Uni" placeholder="University Name" class="uni_box"/>
+                  <input type="text" id="Uni" placeholder="Course Name"><br>
+                        <label for="y_o_j_p_u">Year of joioning and passing</label><br>
+                        <input type="text" id="y_o_j_p_u" placeholder="e.g. 2019-2021"><br>   
+                    </div>
+                </form>
+            </td>
+        <td>
+          <img src="img.jpg" alt="Insitute pictures" class="pic"/>
+        </td>
+        </tr>
+        </table>
+      </div>
+            
+      <div class="side">
+        <div class="footer">
+            <a href="contact_info.html"><input type="button" value="BACK" class="back-button"></input></a>
+            <a href="WorkHistory.html"><input type="button" value="NEXT" class="nxt-button"></input>
+            </a>
+        </div>
+      </div>
+      <div class="b_nav">
+	<ul>
+		<li>
+			Connect with us on social media
+			<li>
+				<div class="images">
+					<a href="https://www.linkedin.com/login" target="_blank"><img src="icons/linkedin.png" alt=""></a>
+					<a href="https://www.facebook.com/" target="_blank"><img src="icons/fb.png" alt=""></a>
+					<a href="https://www.instagram.com/" target="_blank"><img src="icons/ig.jpeg" alt=""></a>
+					<a href="https://twitter.com/login?lang=en" target="_blank"><img src="icons/twit.png" alt=""></a>
+				</div>
+			</li>
+			<div class="career">
+				<li style="font-weight: bold;">
+					CAREER RESOURCES
+				</li>
+				<a href="help.html"><li>Resume Help</li></a>
+				<a href="example.html"><li>Resume Examples</li></a>
+			</div>
+			<div class="company">
+				<li style="font-weight: bold;">
+					OUR COMPANY
+				</li>
+				<a href="about.html"><li>About Us</li></a>
+				<a href=""><li>MMRN</li></a>
+			</div>
+			<div class="support">
+				<li style="font-weight: bold;">
+					SUPPORT
+				</li>
+				<a href="faq.html"><li>FAQ</li></a>
+				<a href="privacy.html"><li>Privacy</li></a>
+				<a href="terms.html">	<li>Terms of Service</li></a>
+				<a href="contactUs.html"><li>Contact Us</li></a>
+			</div>
+			<div class="text">
+				<li>
+					Copyright 2023 - mmrn.com
+				</li>
+			</div>
+		</li>
+	</ul>
+</div>
+	</body>
+</html>

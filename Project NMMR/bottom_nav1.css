@@ -1,0 +1,75 @@
+.b_nav{
+        position: relative;
+        overflow: hidden;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: aliceblue;
+}
+
+.b_nav li{
+    position: relative;
+    top: 50px;
+    left: 50px;
+    display: block;
+    text-decoration: none;
+}
+
+.b_nav .text{
+    position: relative;
+    bottom: 100px;
+    text-align: center;
+}
+
+.b_nav .images{    
+    position: relative;
+    top: 10px;
+    display: inline;
+    padding: 10px;
+    margin-left: 30px;
+}
+.b_nav .images img:hover{
+    border-radius: 10px;
+    border-color: black;
+    background-color: black;
+    mix-blend-mode: darken;
+}
+
+.b_nav .career{
+    position: relative;
+    left: 500px;
+    display: block;
+}
+.b_nav .career  li{
+    position: relative;
+    display: block;
+    top: 0;
+}
+.b_nav .company{
+    position: relative;
+    left: 800px;
+    bottom: 72px;
+    display: block;
+}
+.b_nav .company li{
+    position: relative;
+    display: block;
+    top: 0;
+}
+.b_nav .support{
+    position: relative;
+    left: 1100px;
+    bottom: 194px;
+    display: block;
+}
+.b_nav .support li{
+    position: relative;
+    display: block;
+}
+.b_nav a{
+    text-decoration: none;
+    color: black;
+}
+.b_nav a:hover{
+    text-decoration: underline;
+}

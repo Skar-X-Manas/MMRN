@@ -1,0 +1,211 @@
+<!Doctype html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="nav.css">
+	<link rel="stylesheet" type="text/css" href="bootstrap.min.css">
+	<link rel="stylesheet" href="bottom_nav.css">
+	<script src="bootstrap.min.js"></script>
+	<script src="jquery-3.6.4.min.js"></script>
+	<style>
+		.blink {
+		font-size: 5em;
+		font-family:Cursive;	
+		color: transparent;
+		text-align: left;
+		animation: effect 2s linear infinite;
+		}
+
+		@keyframes effect {
+		0% {
+			background: linear-gradient(
+				black, grey);
+			-webkit-background-clip: text;
+		}
+
+		100% {
+			background: linear-gradient(
+				grey, black);
+			-webkit-background-clip: text;
+		}
+		}
+		.head
+		{
+			padding-top: 100px;
+			padding-left: 50px;
+			font-size:60px;
+			color: white;
+			font-family:Cursive;	
+		}
+		.sub_head
+		{
+		padding-top: 20px;
+		font-size:20px;
+		color: white;
+		padding-left: 50px;
+		text-align: justify;
+		padding-right: 50px;	
+		}
+		
+		.bod
+		{
+			background-size: 1800px 750px;
+			background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' version='1.1' xmlns:xlink='http://www.w3.org/1999/xlink' xmlns:svgjs='http://svgjs.com/svgjs' width='1440' height='560' preserveAspectRatio='none' viewBox='0 0 1440 560'%3e%3cg mask='url(%26quot%3b%23SvgjsMask1010%26quot%3b)' fill='none'%3e%3crect width='1440' height='560' x='0' y='0' fill='url(%23SvgjsLinearGradient1011)'%3e%3c/rect%3e%3cpath d='M1233.0020429663043 591.4640576351087L1198.787745605082 479.5541335215597 1086.877821491533 513.768430882782 1121.0921188527552 625.678354996331z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M199.78326480701224 404.79024754637265L143.62340910015672 318.31165337050334 57.1448149242874 374.47150907735886 113.30467063114291 460.9501032532282z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M839.63 276.96 a177.67 177.67 0 1 0 355.34 0 a177.67 177.67 0 1 0 -355.34 0z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M55.742%2c176.7C91.639%2c178.896%2c127.325%2c161.81%2c145.244%2c130.628C163.108%2c99.542%2c157.897%2c61.374%2c139.801%2c30.423C121.894%2c-0.205%2c91.22%2c-22.758%2c55.742%2c-22.453C20.727%2c-22.152%2c-10.059%2c0.594%2c-25.852%2c31.846C-40.251%2c60.34%2c-32.281%2c92.911%2c-16.612%2c120.728C-0.572%2c149.203%2c23.121%2c174.705%2c55.742%2c176.7' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3cpath d='M114.21 435.22 a107.14 107.14 0 1 0 214.28 0 a107.14 107.14 0 1 0 -214.28 0z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M87.6858639678632-2.065998759059866L199.4826854991012 85.45095933712028 218.897936790468-37.132112911543715z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M785.9804382226698 355.65520984733126L642.755776169284 327.8151557612489 614.9157220832017 471.03981781463466 758.1403841365874 498.87987190071703z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M307.86 155.57 a180.11 180.11 0 1 0 360.22 0 a180.11 180.11 0 1 0 -360.22 0z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3cpath d='M517.27 473.89 a106.41 106.41 0 1 0 212.82 0 a106.41 106.41 0 1 0 -212.82 0z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M205.339%2c224.183C257.468%2c227.131%2c298.427%2c184.414%2c324.023%2c138.906C349.033%2c94.441%2c360.079%2c39.934%2c333.444%2c-3.577C307.698%2c-45.637%2c254.647%2c-55.727%2c205.339%2c-54.98C157.651%2c-54.258%2c106.341%2c-41.817%2c83.786%2c0.205C62.034%2c40.73%2c85.896%2c86.254%2c107.835%2c126.679C131.333%2c169.978%2c156.154%2c221.401%2c205.339%2c224.183' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M168.1084151831117 474.8312894448656L263.25435401515267 403.2757458711674 168.1829740442904 360.9472403562721z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M880.2477330587751 259.2106564469913L761.6156924756208 324.82175116249897 862.1151311378667 387.6207702666278z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M1037.279%2c549.02C1052.348%2c549.348%2c1065.106%2c539.502%2c1073.091%2c526.718C1081.673%2c512.979%2c1087.494%2c495.754%2c1079.268%2c481.799C1071.126%2c467.988%2c1053.297%2c465.305%2c1037.279%2c465.967C1022.618%2c466.573%2c1008.077%2c472.24%2c1000.902%2c485.04C993.862%2c497.599%2c996.951%2c512.7%2c1004.067%2c525.216C1011.282%2c537.906%2c1022.684%2c548.702%2c1037.279%2c549.02' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float3'%3e%3c/path%3e%3cpath d='M613.4942378697846 556.1842041935348L587.3137874309072 407.7074915901269 438.83707482749924 433.8879420290043 465.01752526637665 582.3646546324122z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M-62.83 405.03 a94.8 94.8 0 1 0 189.6 0 a94.8 94.8 0 1 0 -189.6 0z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3cpath d='M183.28795153619157 551.2746272524423L288.9193119101095 617.280426950593 354.9251116082602 511.64906657667507 249.29375123434227 445.64326687852434z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float1'%3e%3c/path%3e%3cpath d='M263.141830075783 341.09925121275023L269.9766033957278 210.68400726524482 139.5613594482224 203.8492339453 132.72658612827757 334.2644778928054z' fill='rgba(28%2c 83%2c 142%2c 0.4)' class='triangle-float2'%3e%3c/path%3e%3c/g%3e%3cdefs%3e%3cmask id='SvgjsMask1010'%3e%3crect width='1440' height='560' fill='white'%3e%3c/rect%3e%3c/mask%3e%3clinearGradient x1='50%25' y1='100%25' x2='50%25' y2='0%25' gradientUnits='userSpaceOnUse' id='SvgjsLinearGradient1011'%3e%3cstop stop-color='%230e2a47' offset='0'%3e%3c/stop%3e%3cstop stop-color='rgba(85%2c 128%2c 184%2c 1)' offset='1'%3e%3c/stop%3e%3c/linearGradient%3e%3cstyle%3e %40keyframes float1 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(-10px%2c 0)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float1 %7b animation: float1 5s infinite%3b %7d %40keyframes float2 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(-5px%2c -5px)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float2 %7b animation: float2 4s infinite%3b %7d %40keyframes float3 %7b 0%25%7btransform: translate(0%2c 0)%7d 50%25%7btransform: translate(0%2c -10px)%7d 100%25%7btransform: translate(0%2c 0)%7d %7d .triangle-float3 %7b animation: float3 6s infinite%3b %7d %3c/style%3e%3c/defs%3e%3c/svg%3e");
+		}
+
+		.box2
+		{
+			height:250px;
+			width:250px;
+			border: 5px ;
+			border-radius:30%;
+			padding:50px;
+		}
+		
+		.btn{
+			margin-top:50px;
+			align-self: center;
+			background-color: #fff;
+			background-image: none;
+			background-position: 0 90%;
+			background-repeat: repeat no-repeat;
+			background-size: 4px 3px;
+			border-radius: 15px 225px 255px 15px 15px 255px 225px 15px;
+			border-style: solid;
+			border-width: 2px;
+			box-shadow: rgba(0, 0, 0, .2) 15px 28px 25px -18px;
+			color: #41403e;
+			cursor: pointer;
+			display: inline-block;
+			font-family:Cursive;
+			font-size: 1rem;
+			line-height: 23px;
+			outline: none;
+			margin-left: 650px;
+			text-decoration: none;
+			transition: all 235ms ease-in-out;
+			user-select: none;
+			-webkit-user-select: none;
+			touch-action: manipulation;
+			}
+
+		.label
+		{
+			margin-top: 40px;
+		}
+		.Step
+		{
+		font-size:20px;
+		font-weight: bold;
+		color:black;
+		margin-left:90px;
+		margin-right:100px;
+		font-family:Cursive;
+		text-shadow: 2px 2px 10px white;
+
+		}
+		.l1
+		{
+		margin-right:10px;
+		}
+		.l2
+		{
+		margin-right:20px;
+		text-align:center;
+		}
+		.guide
+		{
+		justify-content: center;
+		}
+		.step_images
+		{
+		justify-content:center;
+		text-align:center;
+		}
+		
+
+		.btn:hover {
+		box-shadow: rgba(0, 0, 0, .3) 2px 8px 8px -5px;
+		transform: translate3d(0, 2px, 0);
+		}
+
+		.btn:focus {
+		box-shadow: rgba(0, 0, 0, .3) 2px 8px 4px -6px;
+		}
+	</style>
+</head>
+<body class="bod">
+<nav>
+<div class="dropdown">
+	<img src="icons/icons8-menu-rounded-90.png" height="60px" width="65px">
+	<div class="hbButton">
+		<a href="contactUs.html"><li>Contact Us</li></a>
+		<a href="feedback.html"><li>Feedback</li></a>
+		<a href="members.html"><li>Members</li></a>
+	</div>
+</img>
+</div>
+<div class="center">
+	<ul>
+		<a href="home.html"><li>NMMR Resume Builder</li></a>
+	</ul>
+</div>
+</nav>
+
+<div class="head">
+    Resume Help
+</div>
+<div class="sub_head">
+    Begin with your Contact Information: Start with your name, phone number, email address, and professional social media profiles (if applicable). Place this information at the top of the page so that employers can easily find it.
+    Education and Qualifications: List your educational background starting with the most recent degree you earned. Include the name of the institution, degree earned, major or field of study, and the dates you attended. You may also include any relevant coursework, honors, or awards you received.
+    Work Experience: List your work experience in reverse chronological order, starting with your most recent job. For each job, include your job title, company name, employment dates, and a bulleted list of your responsibilities and accomplishments. Use action verbs to start each bullet point and quantify your achievements wherever possible.
+    Skills: List any relevant skills that you possess that were not covered in your work experience or education sections. This could include technical skills, language proficiency, or other abilities that are relevant to the job you are applying for.
+    Finalize Your Resume: Proofread your resume carefully for spelling and grammatical errors. Make sure the font is easy to read, and the formatting is consistent throughout. It is also important to tailor your resume to the specific job you are applying for.
+    Download Your Resume: Once you are satisfied with your resume, save it as a PDF and download it. This will ensure that the formatting is preserved, and the document is easy to send to potential employers.
+</div><br><br><br><br>
+
+<div class="b_nav">
+	<ul>
+		<li>
+			Connect with us on social media
+			<li>
+				<div class="images">
+					<a href="https://www.linkedin.com/login" target="_blank"><img src="icons/linkedin.png" alt=""></a>
+					<a href="https://www.facebook.com/" target="_blank"><img src="icons/fb.png" alt=""></a>
+					<a href="https://www.instagram.com/" target="_blank"><img src="icons/ig.jpeg" alt=""></a>
+					<a href="https://twitter.com/login?lang=en" target="_blank"><img src="icons/twit.png" alt=""></a>
+				</div>
+			</li>
+			<div class="career">
+				<li style="font-weight: bold;">
+					CAREER RESOURCES
+				</li>
+				<a href="help.html"><li>Resume Help</li></a>
+				<a href="example.html"><li>Resume Examples</li></a>
+			</div>
+			<div class="company">
+				<li style="font-weight: bold;">
+					OUR COMPANY
+				</li>
+				<a href="about.html"><li>About Us</li></a>
+				<a href=""><li>MMRN</li></a>
+			</div>
+			<div class="support">
+				<li style="font-weight: bold;">
+					SUPPORT
+				</li>
+				<a href="faq.html"><li>FAQ</li></a>
+				<a href="privacy.html"><li>Privacy</li></a>
+				<a href="terms.html">	<li>Terms of Service</li></a>
+				<a href="contactUs.html"><li>Contact Us</li></a>
+			</div>
+			<div class="text">
+				<li>
+					Copyright 2023 - mmrn.com
+				</li>
+			</div>
+		</li>
+	</ul>
+</div>
+</body>
+</html>
+	
